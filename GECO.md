@@ -5,6 +5,7 @@ Les ministères utilisateurs sont :
     Justice
     Finances
     Culture
+    PM
     Intérieur
 
 Les ministères suivants ont également évalué l'outil :
@@ -15,18 +16,18 @@ L’interface est compatible avec les navigateurs les plus courants : Internet E
 
 Un fichier de suivi Excel associé permet d'assurer l'historisation des cas traités et des faux écarts.
 
-Aperçu de l'outil : GECO-MJ_présentation_v1.0_2017-05-10.pdf
+Aperçu de l'outil : [Présentation du 10 mai 2017 par le ministère de la Justice.pdf](https://github.com/DISIC/sirh-paye-GEST-compar/blob/master/GECO-MJ_pr%C3%A9sentation_v1.0_2017-05-10.pdf)
 
-Dispositif et fichier de suivi associé à l'outil
+[Dispositif et fichier de suivi associé à l'outil](https://github.com/DISIC/sirh-paye-GEST-compar/wiki/Geco-fichier-de-suivi-des-ecarts-associe-a-la-detection-geco)
 
 Conseils pour installer l'outil : L'outil est développé en PHP et il nécessite une installation très simple sur un serveur web. Aucune base de données n’est nécessaire.
 
-GECO-MJ_DINSIC_Présentation_technique__V1.0_2017-05-10.pptx
+[GECO-MJ_DINSIC_Présentation_technique__V1.0_2017-05-10.pptx](https://github.com/DISIC/sirh-paye-GEST-compar/blob/master/GECO-MJ_DINSIC_Pr%C3%A9sentation_technique__V1.0_2017-05-10.pptx)
 
 Code de l'outil :
 
 Cette version permet de ne pas afficher les alertes "développeur"
-geco-2018-01-23.zip
+[geco-2018-01-23.zip](https://github.com/DISIC/sirh-paye-GEST-compar/blob/master/GECO-v2018-01-23.zip)
 
 Fichier de paramétrage de l'outil déjà présents dans le zip du code (à modifier par l'administrateur du système) : vars.php vars.php Les valeurs de paramétrage des mouvements peuvent être modifiées dans le fichier VARS.PHP :
 
