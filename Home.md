@@ -6,4 +6,4 @@ GECO
 
 Fichier de suivi des écarts
 
-GECOM
+[GECOM](https://github.com/DISIC/sirh-paye-GEST-compar/wiki/GECOM)
