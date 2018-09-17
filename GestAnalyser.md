@@ -3,7 +3,7 @@ Cet outil est donc à utiliser pour faire des vérifications supplémentaires en
 
 Utilisation
 
-Il suffit de lancer "GestAnalyzer-1.3.1.exe" et de charger deux fichiers à comparer.
+Il suffit de lancer "[gestanalyser_1.3.1.zip](https://github.com/DISIC/sirh-paye-GEST-compar/blob/master/gestanalyser_1.3.1.zip)" et de charger deux fichiers à comparer.
 
 Manuel d'utilisation complet
 SIRHEN_Manuel_utilisateur_GestAnalyzer.doc
