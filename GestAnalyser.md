@@ -5,10 +5,4 @@ Utilisation
 
 Il suffit de lancer "[gestanalyser_1.3.1.zip](https://github.com/DISIC/sirh-paye-GEST-compar/blob/master/gestanalyser_1.3.1.zip)" et de charger deux fichiers à comparer.
 
-Manuel d'utilisation complet
-SIRHEN_Manuel_utilisateur_GestAnalyzer.doc
-
-Outil
-
-En raison de la taille de l’outil (39 Mo) directement exécutable sur un poste Windows, nous vous invitons à faire une demande de l'outil via la BAL
-SGMAP-DINSIC-DP-SIRH@modernisation.gouv.fr
+[Manuel utilisateur de GestAnalyser](https://github.com/DISIC/sirh-paye-GEST-compar/blob/master/gestanalyser_Manuel_utilisateur.doc)
