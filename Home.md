@@ -9,12 +9,5 @@ Les différents outils disponibles en partage interministériel pour la comparai
 [GECOM](https://github.com/DISIC/sirh-paye-GEST-compar/wiki/GECOM)
 
 
-Pour plus d'information, vous pouvez contacter la DP-SIRH au sein de la DINSIC 
-dpsirh.dinsic@modernisation.gouv.fr
-
-Arnaud CHAMEROIS 
-
-Direction de Programme SIRH-Paye
-Service «performance des services numériques »
-Direction interministérielle du numérique et du système d’information et de communication de l’État
+Pour plus d'information, vous pouvez contacter l'équipe Harmonie du ministère de la Justice, l'équipe RenoiRH du CISIRH ou un ancien membre de la direction de programme SIRH-Paye.
 
